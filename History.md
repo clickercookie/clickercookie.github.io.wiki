@@ -10,4 +10,5 @@
 _The 0.3 update was never released due to the sheer amount of content in the 0.4 update._ <br>
 **March 24th - 0.4:** Added Upgrades, final Wallet and Church buildings, and the Beta branch. <br>
 **March 24th - 0.4.1:** COLOR! <br>
+**May 6th - 0.5**: Many updates, but saving is the primary focus of this update.
 _End of current updates_
