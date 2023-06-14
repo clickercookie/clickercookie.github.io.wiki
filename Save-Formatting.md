@@ -49,6 +49,9 @@ The format for the save is simple, and the order is shown below. All values are 
 | 41. grandmaPromptClicks |
 | 42. hasCheated |
 | 43. won |
+| 44. isModded |
+| 45. versionBranch |
+Note: versionBranch is not used the same as other items in this list. It's only read when _importing_ a save. Autosaves do not read this variable.
 
 # Editing
 A .ccsave file is actually just a disguised .json file and is relatively easy to read and edit. While it may be difficult to understand most of what this does, by looking in the main.js file and finding what these variables do, you can easily figure out how to edit your save.
