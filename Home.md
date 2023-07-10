@@ -1,5 +1,5 @@
 Welcome to the Clicker Cookie wiki!
 
-This contains everything from buildings, upgrades, history, and development tutorials.
+This contains documentation for contributors on how many different internal systems function.
 
-Its still in active development, so not everything promised is here yet, but know its coming!
+Its still in active development, and is constantly changing!
