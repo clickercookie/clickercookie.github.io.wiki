@@ -12,5 +12,5 @@ _The 0.3 update was never released due to the sheer amount of content in the 0.4
 **Version 0.4.1 - March 24th:** COLOR! <br>
 **Version 0.5 - May 6th:** Many updates, but saving is the primary focus of this update. <br>
 **Version 0.5.1: Objects Everywhere - May 24th:** Most highlighted update is the switch to using objects for storing majority of the data, among other changes such as cookie wobble. <br>
-**Version 0.5.2: hold the phone - May 24th:** The two primary updates are the addition of the mobile version and the modding system. <br>
+**Version 0.5.2: hold the phone - June 23rd:** The two primary updates are the addition of the mobile version and the modding system. <br>
 _End of current updates_
