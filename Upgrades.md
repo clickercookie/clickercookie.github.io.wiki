@@ -15,7 +15,7 @@ Upgrades are based entirely on a system of ID's, wherein every upgrade has an ID
 | 6 | Rocking Chair | 5000 | newest addition to the porch* | undefined |
 | 7 | grandpa3 | 50000 | temp | undefined |
 | 8 | grandpa4 | 5000000 | temp | undefined |
-| 9 | grandpa5 | 500000000 | temp | undefined |
+| 9 | shotgun | 500000000 | grandpa's precious* | undefined |
 | 10 | Pig Slop | 11000 | Wait, what have we been feeding them before now? | ranch-upgrade1.png |
 | 11 | ranch2 | 55000 | temp | undefined |
 | 12 | ranch3 | 550000| temp | undefined |
@@ -29,7 +29,7 @@ Upgrades are based entirely on a system of ID's, wherein every upgrade has an ID
 | 20 | Medkits | 1300000 | Constant supply of Band-Aids in case of emergency | worker-upgrade1.png |
 | 21 | worker2 | 6500000 | temp | undefined |
 | 22 | worker3 | 65000000 | temp | undefined |
-| 23 | worker4 | 6500000000 | temp | undefined |
+| 23 | safe | 6500000000 | you can keep your cookies even <b>safe</b>r!! | safe.png |
 | 24 | worker5 | 650000000000 | temp | undefined |
 | 25 | 200 dollar bills | 14000000 | I'm sure the federal reserve will be okay with this...* | undefined |
 | 26 | worker2 | 70000000 | temp | undefined |
