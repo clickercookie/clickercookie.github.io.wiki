@@ -24,5 +24,5 @@ helper.popup.createAdvanced(300,200,`<p class='popup-content'>hello everyone!</p
     <button onclick='helper.popup.destroyAdvanced()' id='simplePopupButton' class='popup-button'>This destroys the popup!</button>
 `);
 ```
-Like in the example above, you should use backticks inside your `html` string to break it up into multiple lines for code readability.
+Like in the example above, you should use backticks instead of quotation marks for your `html` string to break it up into multiple lines for code readability.
 
