@@ -2,7 +2,7 @@
 There are two types of popups available for usage, a simple popup with predetermined HTML (Use your browsers Find shortcut for simplePopup in index.html) and an advanced popup, where you declare the HTML to be used.
 
 ## Simple Popups
-Creating a simple popup is a self explanatory task using the parameters of the `helper.popup.createSimple` method. If you can't understand them, use the table below for an explanation.
+Creating a simple popup is a trivial task using the parameters of the `helper.popup.createSimple` method. If you can't understand them, use the table below for an explanation.
 | Parameter | Usage | Type | Required? |
 | ----------- | ----------- | ----------- | ----------- |
 | x | Declares the width of the popup. | number | Yes |
@@ -15,7 +15,7 @@ Creating a simple popup is a self explanatory task using the parameters of the `
 | isError | Is your popup an error (red border)? | boolean | No, default: `false` |
 
 ## Advanced Popups
-
+**Note: As of 0.6, advanced popups do not have a filter parameter. It may be re-introduced at a later date.** <br>
 Advanced popups have only four parameters, `x`, `y`, `html`, and `filter`. `x` and `y` serve the same purpose as in a simple popup, for width and height. `filter` is a boolean to toggle whether a filter is applied when the popup is created, but `html` is different. `html` declares the HTML for the popup, and has a few differences and quirks that might need to be known. First, the default color for text is white, so you need to use the `popup-content` class for all of your text. Second, by default, buttons aren't placed inside the popup, so you will need to manually create one. Third, popup button actions are not currently implemented as a feature within the createAdvanced popup method, so for a special button you will need to create a new function and place it in your button's `onclick` attribute. <br>
 Example of a valid advanced popup: <br>
 ```
