@@ -45,7 +45,7 @@ Upgrades are based entirely on a system of ID's, wherein every upgrade has an ID
 
 This table may not always be up to date, so it's best to view the source code for a fully updated version. The names of the arrays are shown below. <br>
 ----------- <br>
-ID -> Indexes of any of the following arrays. <br>
+ID -> Indices of any of the following arrays. <br>
 Name -> `upgrades.names`<br>
 Price -> `upgrades.prices`<br>
 Quote -> `upgrades.quotes`<br>
