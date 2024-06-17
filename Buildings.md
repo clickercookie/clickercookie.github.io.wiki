@@ -1,6 +1,6 @@
 # Buildings
 ## Breakdown
-Buildings are created by using the `Building` class, requiring the following parameters:
+Buildings are created by creating an instance of the `Building` class, requiring the following parameters:
 | Parameter   | Usage       | Type | Required? |
 | ----------- | ----------- | ---- | --------- |
 | name | The name of the building. If the version of the game is less than 0.7, then this must be the object instance name! | `string` | Yes
