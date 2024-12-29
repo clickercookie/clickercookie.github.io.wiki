@@ -1,6 +1,9 @@
 # Warning!
 **Adding mods without verifying their legitimacy can result in unintended side effects! We are not responsible for any damages that may be caused by mods!**
 
+# Double Warning!
+**0.7 is making MAJOR changes to the modding system, any mod created for 0.6 will not even work a little bit once 0.7 releases.**
+
 # Installing a mod
 ### URL Method (Recommended)
 To install via a URL, a mod author should supply a link to the direct Javascript of this mod. This can be pasted into the "From URL" form on the Add Mod popup accessible via Options.
@@ -43,3 +46,6 @@ Example: <br>
 \> If this doesn't succeed, this could be because your repo isn't named `<your username>.github.io`. It might be named something unique, in which case the link to find your file will be _slightly_ different. In our scenario, it would look something like `<your username>.github.io/<your repo name>/mods/mod.js`.
 ### From File
 Distributing your mod from a file is simpler to set up, but also has some downsides, mainly being users having to manually update their mod file when you release a new update. To distribute from file, just supply the user with your JS file containing your source code.
+
+## Show us what you made!
+Make a new discussion on the [show and tell](https://github.com/clickercookie/clickercookie.github.io/discussions/categories/show-and-tell) so other people can find your creation!
