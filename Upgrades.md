@@ -1,5 +1,7 @@
+# Hey!
+### These docs are out of date (0.6 -> 0.7). Please be patient while we update them :D
+
 **This page is intended primarily for development purposes only.**  
-**This page is for the 0.6 Beta version and not for the current 0.5.2 Main version**
 
 # Explanation
 Upgrades are based entirely on a system of ID's, wherein every upgrade has an ID, and that ID has specific properties assigned to it, like price, name, quotes, and images. These ID's are actually references to items in an array, and the upgrade handler creates an upgrade by searching through arrays that store data about the upgrades (price, name, quotes, and images) with the given index. Below is a table showing ID's and the data associated with them (**WIP**).
