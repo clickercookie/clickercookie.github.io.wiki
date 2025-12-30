@@ -1,8 +1,8 @@
+# Hey!
+### These docs are out of date (0.6 -> 0.7). Please be patient while we update them :D
+
 # Warning!
 **Adding mods without verifying their legitimacy can result in unintended side effects! We are not responsible for any damages that may be caused by mods!**
-
-# Double Warning!
-**0.7 is making MAJOR changes to the modding system, any mod created for 0.6 will not even work a little bit once 0.7 releases.**
 
 # Installing a mod
 ### URL Method (Recommended)
