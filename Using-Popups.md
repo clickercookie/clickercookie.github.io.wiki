@@ -1,3 +1,6 @@
+# Hey!
+### These docs are out of date (0.6 -> 0.7). Please be patient while we update them :D
+
 # Choosing a Popup
 There are two types of popups available for usage, a simple popup with predetermined HTML (Use your browsers Find shortcut for simplePopup in index.html) and an advanced popup, where you declare the HTML to be used.
 
